@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <style name="Theme.AnswerAI" parent="Theme.AppCompat.Light.DarkActionBar" />
+    <style name="Theme.AnswerAI.Dialog" parent="Theme.AppCompat.Light.Dialog.Alert" />
+    <string name="accessibility_desc">Answer AI ko screen ka text padhne deta hai, taaki floating bubble se question ka answer de sake. Password kabhi nahi padhta.</string>
+</resources>
